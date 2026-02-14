@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 32px;
+}
+
+p {
+    font-size: 20px;
+    color: #444;
+}
+
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop hidden>
+    <source src="C:\Users\SrinithiNataraj\Downloads\unakaga_poranthene_Balram_Sandhya_SP_Charan_Anu_Anand.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>❤️ I Love You Forever ❤️</h1>
+    <p>“எனக்காக பிறந்தாயே… என் அழகா ❤️🥰”</p>
+    <p>Forever and always 🥰</p>
+</div>
+
+<script>
+
+    const card = document.getElementById("card");
+    const noBtn = document.getElementById("noBtn");
+    const music = document.getElementById("bgMusic");
+    
+    function showCard() {
+        document.getElementById("home").style.display = "none";
+        card.style.display = "block";
+    
+        // Initial position
+        noBtn.style.left = "180px";
+        noBtn.style.top = "180px";
+    
+        // Play music
+        music.play();
+    }
+    
+</script>
+<div id="box">
+
+    <h2>💝 Special Surprise 💝</h2>
+
+    <button onclick="openSurprise()">
+        Click to Open Surprise
+    </button>
+
+</div>
+
+<script>
+
+function openSurprise() {
+
+    // Go to next page
+    window.location.href = "love.html";
+
+}
+
+</script>
+</body>
+</html>
